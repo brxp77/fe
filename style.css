@@ -1,0 +1,220 @@
+body {
+    background-color: #073b4c;
+   }
+   
+   .body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+   }
+   
+   h2 {
+    animation: 1s blink linear infinite;
+    display: flex;
+    justify-content: center;
+   }
+   
+   .birthdayCard {
+    position: relative;
+    width: 250px;
+    height: 350px;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    transform: perspective(2500px);
+    transition: 1s;
+    left: -40px;
+   }
+   
+   .cardFront {
+    position: relative;
+    background-color: #fff;
+    width: 300px;
+    height: 400px;
+    overflow: hidden;
+    transform-origin: left;
+    box-shadow: inset 100px 20px 100px rgba(0, 0, 0, .2), 30px 0 50px rgba(0, 0, 0, 0.4);
+    transition: .6s;
+   }
+   
+   .happy {
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+    margin: 30px;
+    background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+    transition: .1s;
+   }
+   
+   .hearts {
+    position: absolute;
+   }
+   
+   .heartOne,
+   .heartTwo,
+   .heartThree,
+   .heartFour {
+    position: absolute;
+    width: 85px;
+    height: 95px;
+    background-color: rgb(239, 71, 111, 0.7);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+   }
+   
+   .heartOne {
+    background-color: rgb(239, 71, 111, 0.7);
+    left: 20px;
+    top: 350px;
+   }
+   
+   .heartTwo {
+    background-color: rgb(6, 214, 160, 0.7);
+    left: 90px;
+    top: 320px;
+   }
+   
+   .heartThree {
+    background-color: rgb(255, 209, 102, 0.7);
+    left: 160px;
+    top: 350px;
+   }
+   
+   .heartFour {
+    background-color: rgb(17, 138, 178, 0.7);
+    left: 240px;
+    top: 330px;
+   }
+
+   
+   
+   .heartOne:before,
+   .heartTwo:before,
+   .heartThree:before,
+   .heartFour:before,
+   .heartOne:after,
+   .heartTwo:after,
+   .heartThree:after,
+   .heartFour:after,
+   .heartFive:after,
+   .heartFour:after  {
+    content: "";
+    position: absolute;
+    width: 85px;
+    height: 95px;
+    border-radius: 50%;
+    background-color: inherit;
+   }
+   
+   .heartOne:before,
+   .heartTwo:before,
+   .heartThree:before,
+   .heartFour:before {
+    top: -42.5px;
+    left: 0;
+   }
+   
+   .heartOne:after,
+   .heartTwo:after,
+   .heartThree:after,
+   .heartFour:after {
+    left: 42.5px;
+    top: 0;
+   }
+   
+   .cardInside {
+    position: absolute;
+    background-color: #fff;
+    width: 280px;
+    height: 400px;
+    z-index: -1;
+    left: 0;
+    top: 0;
+    box-shadow: inset 100px 20px 100px rgba(0, 0, 0, 0.2);
+   }
+   
+   p {
+    font-family: cursive;
+    margin: 15px 10px 10px 30px;
+    color: #333;
+   }
+   
+   .name {
+    position: absolute;
+    left: 150px;
+    /*top: 310px;*/
+    color: #000000;
+    text-decoration: underline;
+   }
+
+   .desc {
+    font-size: 18px;     
+   }
+
+   .desc2 {
+    margin-top: 15px; /* Ajuste o valor conforme necessário */
+    font-size: 18px;   
+   }
+
+   .title {
+    font-size: 17px;     
+   }
+   
+   .back {
+    font-family: Tahoma, sans-serif;
+    color: #333;
+    text-align: center;
+    margin: 30px;
+    outline-color: #333;
+    outline-style: dashed;
+   }
+   
+   .birthdayCard:hover {
+    transform: perspective(2500px) rotate(5deg);
+    box-shadow: inset 100px 20px 100px rgba(0, 0, 0, .2), 0 10px 100px rgba(0, 0, 0, 0.5);
+   }
+   
+   .birthdayCard:hover .cardFront {
+    transform: rotateY(-160deg);
+   }
+   
+   .birthdayCard:hover .happy {
+    visibility: hidden;
+   }
+   
+   @keyframes blink {
+    30% {
+     color: rgb(34, 3, 148);
+    }
+   
+
+   }
+   
+   footer {
+    font-size: 10px;
+    color: white;
+    position: absolute;
+    bottom: 0px;
+   }
+   
+   footer a {
+    color: white;
+   }
+   
+
+   .separation2 {
+    margin-top: 5px; /* Ajuste o valor conforme necessário */
+   }
+
+   
+   @media only screen and (max-width: 600px) {
+      .birthdayCard {
+          width: 200px!important; /* Ajusta o tamanho para telas menores */
+          height: auto; /* Ajusta automaticamente a altura */
+      }
+
+      h2 {
+          font-size: 18px; /* Reduz o tamanho da fonte para telas menores */
+      }
+   }
+   
